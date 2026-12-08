@@ -4,6 +4,7 @@
   "icon": "baidu.svg",
   "display": "百度语音合成",
   "homepage": "https://github.com/heyshuo/pot-app-tts-plugin-baidu",
+  "version": "1.0.0",
   "needs": [
     {
       "key": "apiKey",

@@ -1,6 +1,6 @@
 # 百度语音合成 Pot 插件
 
-基于百度「短文本在线合成」接口，为 [Pot](https://pot-app.com/) 提供中英文朗读。
+基于百度 `短文本在线合成` 接口，为 [Pot](https://pot-app.com/) 提供中英文朗读。
 
 ## 获取 API Key 与 Secret Key
 
